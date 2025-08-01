@@ -1,0 +1,7 @@
+{
+  "build_from": {
+    "aarch64": "buanet/iobroker:latest",
+    "amd64": "buanet/iobroker:latest",
+    "armv7": "buanet/iobroker:latest"
+  }
+}
